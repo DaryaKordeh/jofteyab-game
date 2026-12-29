@@ -1,252 +1,719 @@
 <!doctype html>
-<html lang="en" dir="ltr">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Beauty — Glow Like Never Before</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-  <style>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="style.css" rel="stylesheet" />
+    <title>جفت‌یاب - بازی حافظه برای کودکان</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@500;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-    :root{
-      --bg: rgb(253, 178, 209);
-      --soft-pink:#f6dfe2;
-      --mid-pink:#ffe0e3;
-      --rose:#bd505b;
-      --deep:#853543;
-      --muted:#ffffff;
-      --accent:#ff919e;
-      --container:1180px;
-      --card-shadow:0 12px 30px rgba(139,59,72,0.08);
-    }
-
-    *{box-sizing:border-box}
-
-    html,body{height:100%}
-
-    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;color:#140c0e;background:var(--bg);-webkit-font-smoothing:antialiased}
-
-    a{text-decoration:none;color:inherit}
-
-    .wrap{max-width:var(--container);margin:0 auto;padding:22px}
-
-
-    /* HEADER */
-    header.site{background:#fff;padding:10px 0;box-shadow:0 2px 8px rgba(0,0,0,0.03);position:sticky;top:0;z-index:40}
-
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
-    
-    .brand{font-family:'Playfair Display',serif;font-size:22px;letter-spacing:2px;color:var(--deep);font-weight:700}
-
-    nav ul{display:flex;gap:18px;align-items:center;margin:0;padding:0;list-style:none}
-
-    nav a{font-size:14px;color:#6b4a52;padding:8px 10px;border-radius:8px}
-
-    nav a:hover{background:var(--muted)}
-
-    .actions{display:flex;gap:12px;align-items:center}
-
-    .icon-btn{padding:8px 12px;border-radius:999px;border:1px solid rgba(139,59,72,0.06);background:#fff;display:inline-flex;align-items:center;gap:8px}
-
-    .btn-primary{background:var(--rose);color:#fff;padding:10px 16px;border-radius:999px;font-weight:600;border:none}
-    
-    .btn-primary:hover{transform:translateY(-3px);box-shadow:var(--card-shadow)}
-
-
-    /* HERO */
-    .hero{margin:22px 0;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,var(--muted),#fff);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:36px}
-    .hero-left{padding:24px}
-    .eyebrow{font-size:13px;color:#b77f86;text-transform:uppercase;letter-spacing:1px}
-    .hero-title{font-family:'Playfair Display',serif;font-size:44px;margin:12px 0;color:#3d1f23}
-    .hero-sub{color:#6b4a52;margin-bottom:18px;max-width:520px}
-    .hero-cta{display:flex;gap:12px;align-items:center}
-    .hero .img-wrap{display:flex;justify-content:center}
-    .hero img{max-width:100%;height:auto;border-radius:10px;box-shadow:var(--card-shadow)}
-
-    /* Featured products strip */
-    .featured{background:#fff;padding:18px 20px;border-radius:14px;box-shadow:0 6px 20px rgba(139,59,72,0.03);display:flex;gap:18px;align-items:center;overflow:auto}
-    .product-item{min-width:140px;text-align:center;padding:12px;border-radius:10px}
-    .product-item img{width:100%;height:90px;object-fit:contain;border-radius:8px}
-    .product-item h4{margin:10px 0 4px;font-size:13px}
-    .product-item p{margin:0;font-size:12px;color:#9b6b73}
-
-    /* Promo banner */
-    .promo{display:flex;gap:22px;align-items:center;margin:30px 0;padding:28px;border-radius:14px;background:linear-gradient(90deg,var(--soft-pink),#fff);box-shadow:var(--card-shadow)}
-    .promo .left{flex:1}
-    .promo h3{font-family:'Playfair Display',serif;font-size:26px;margin:0 0 8px}
-    .promo p{margin:0 0 12px;color:#6b4a52}
-    .promo .shop-btn{background:var(--deep);color:#fff;padding:10px 18px;border-radius:999px}
-    .promo .product-stack{display:flex;gap:10px;align-items:center}
-    .promo img{max-width:120px;border-radius:10px}
-
-    /* Cards row */
-    .cards-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
-    .info-card{background:#fff;border-radius:12px;padding:18px;text-align:center;box-shadow:0 10px 30px rgba(139,59,72,0.04)}
-    .info-card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
-    .info-card h4{margin:12px 0 6px}
-    .info-card p{margin:0;color:#8d5b63;font-size:14px}
-
-    /* Footer */
-    footer.site{margin-top:40px;background:linear-gradient(180deg,hsl(345, 100%, 79%),var(--muted));padding:28px;border-radius:12px}
-    .footer-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
-    .newsletter{flex:1}
-    .newsletter input{padding:12px 14px;border-radius:8px;border:1px solid rgba(218, 36, 66, 0.5);width:320px;max-width:100%}
-    .socials{display:flex;gap:12px;align-items:center}
-    .socials a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#ff9191;border:1px solid rgba(139,59,72,0.06)}
-    .socials a:hover{transform:translateY(-4px);box-shadow:var(--card-shadow)}
-    .footer-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}
-    .small{font-size:13px;color:#9b6b73}
-
-    /* Hover states for product items */
-    .product-item:hover{transform:translateY(-6px);transition:transform .25s ease}
-
-    /* Responsive */
-    @media (max-width:980px){
-      .hero{grid-template-columns:1fr;text-align:center;padding:22px}
-      .hero-left{order:2}
-      .hero .img-wrap{order:1}
-      .featured{overflow-x:auto}
-      .cards-row{grid-template-columns:repeat(2,1fr)}
-      .footer-top{flex-direction:column;align-items:center}
-    }
-    @media (max-width:560px){
-      .wrap{padding:12px}
-      .hero-title{font-size:30px}
-      .featured{gap:12px}
-      .cards-row{grid-template-columns:1fr}
-      nav ul{display:none}
-      .actions .icon-btn:nth-child(1){display:none}
-    }
-  </style>
-</head>
-<body>
-  <header class="site">
-    <div class="wrap nav">
-      <div class="brand">BEAUTY.BY.DARYA</div>
-      <nav>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#featured">Featured</a></li>
-          <li><a href="#sale">Sale</a></li>
-          <li><a href="#about">About</a></li>
-        </ul>
-      </nav>
-      <div class="actions">
-        <a class="icon-btn" href="#">Login</a>
-        <a class="btn-primary" href="#">Shop Now</a>
-      </div>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="hero" aria-label="Hero">
-      <div class="hero-left">
-        <div class="eyebrow">Glow like</div>
-        <h1 class="hero-title">Glow like never before!</h1>
-        <p class="hero-sub">Premium luxurious skincare collection curated to brighten, hydrate and restore — discover our limited edition range.</p>
-        <div class="hero-cta">
-          <a class="btn-primary" href="#sale">Shop Gift</a>
-          <a class="icon-btn" href="#featured">Explore</a>
-        </div>
-      </div>
-      <div class="img-wrap">
-        <img src="/mnt/data/IMG_4628.jpeg" alt="hero products">
-      </div>
-    </section>
-
-    <section id="featured" style="margin-top:10px">
-      <div class="featured" aria-label="Featured Products">
-        <!-- Reuse hero image as placeholder; replace with real product thumbnails if available -->
-        <div class="product-item">
-          <img src="/mnt/data/IMG_4628.jpeg" alt="product 1">
-          <h4>LANE VENUS</h4>
-          <p>$39.00</p>
-        </div>
-        <div class="product-item">
-          <img src="/mnt/data/IMG_4628.jpeg" alt="product 2">
-          <h4>FORMENION</h4>
-          <p>$29.00</p>
-        </div>
-        <div class="product-item">
-          <img src="/mnt/data/IMG_4628.jpeg" alt="product 3">
-          <h4>SHINE N HUES</h4>
-          <p>$19.00</p>
-        </div>
-        <div class="product-item">
-          <img src="/mnt/data/IMG_4628.jpeg" alt="product 4">
-          <h4>PEARL MIST</h4>
-          <p>$49.00</p>
-        </div>
-        <div class="product-item">
-          <img src="/mnt/data/IMG_4628.jpeg" alt="product 5">
-          <h4>SKIN ROSÉ</h4>
-          <p>$34.00</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="sale" class="promo">
-      <div class="left">
-        <h3>Spring Beauty Sale</h3>
-        <p>Up to 40% Off — Selected bestsellers for a limited time.</p>
-        <div style="display:flex;gap:12px;margin-top:12px;align-items:center"><a class="shop-btn" href="#" style="background:var(--rose);color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none">Shop Now</a><a href="#" style="padding:10px 14px;border-radius:999px;background:#fff;border:1px solid rgba(139,59,72,0.06)">Learn More</a></div>
-      </div>
-      <div class="product-stack">
-        <img src="/mnt/data/IMG_4628.jpeg" alt="pack 1">
-        <img src="/mnt/data/IMG_4628.jpeg" alt="pack 2">
-        <img src="/mnt/data/IMG_4628.jpeg" alt="pack 3">
-      </div>
-    </section>
-
-    <section class="cards-row" aria-label="Info cards">
-      <article class="info-card">
-        <img src="/mnt/data/IMG_4628.jpeg" alt="mask">
-        <h4>Beauty Treatments</h4>
-        <p>Expert tips and formulations for a radiant complexion.</p>
-      </article>
-      <article class="info-card">
-        <img src="/mnt/data/IMG_4628.jpeg" alt="rose">
-        <h4>Natural Ingredients</h4>
-        <p>Carefully selected botanicals for gentle care.</p>
-      </article>
-      <article class="info-card">
-        <img src="/mnt/data/IMG_4628.jpeg" alt="model">
-        <h4>Trusted by Experts</h4>
-        <p>Clinically-inspired routines for visible results.</p>
-      </article>
-    </section>
-  </main>
-
-  <footer class="site wrap" role="contentinfo">
-    <div class="footer-top">
-      <div class="newsletter">
-        <h4>Join our newsletter</h4>
-        <p class="small">Sign up for early access to new drops and exclusive offers.</p>
-        <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
-          <input type="email" placeholder="Enter your email" />
-          <button class="btn-primary">Subscribe</button>
-        </div>
-      </div>
-      <div style="width:280px;text-align:right">
-        <h4>Contact</h4>
-        <p class="small">support@beautyshop.com<br/>+1 (555) 123-4567</p>
-        <div style="margin-top:12px" class="socials">
-          <a href="#" aria-label="facebook">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.07C22 6.49 17.52 2 11.94 2S2 6.49 2 12.07c0 4.9 3.52 8.97 8.12 9.79v-6.92H7.9v-2.87h2.22V9.41c0-2.2 1.31-3.42 3.32-3.42.96 0 1.97.17 1.97.17v2.17h-1.11c-1.09 0-1.43.68-1.43 1.38v1.67h2.43l-.39 2.87h-2.04V21.86C18.48 20.99 22 16.98 22 12.07z" fill="#6b4a52"/></svg>
-          </a>
-          <a href="#" aria-label="instagram">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 6.5A4.5 4.5 0 1016.5 13 4.5 4.5 0 0012 8.5zM18.5 6a1.1 1.1 0 11-1.1-1.1A1.1 1.1 0 0118.5 6z" fill="#6b4a52"/></svg>
-          </a>
-          <a href="#" aria-label="twitter">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 5.92c-.63.28-1.3.48-2 .57a3.46 3.46 0 001.52-1.9 6.94 6.94 0 01-2.2.84A3.47 3.47 0 0016.2 5c-1.9 0-3.45 1.56-3.45 3.48 0 .27.03.54.08.79A9.86 9.86 0 013 6.6a3.48 3.48 0 001.07 4.64c-.52 0-1.02-.16-1.45-.4v.04c0 1.7 1.2 3.12 2.8 3.44-.48.13-.99.2-1.52.2-.37 0-.73-.03-1.08-.1.73 2.28 2.87 3.94 5.4 3.99A6.98 6.98 0 012 19.54a9.84 9.84 0 005.33 1.56c6.4 0 9.9-5.37 9.9-10.03v-.46A6.9 6.9 0 0022 5.92z" fill="#6b4a52"/></svg>
-          </a>
-        </div>
+  <body>
+    <div class="screen active" id="home">
+      <div class="decor" id="decor"></div>
+      <div class="home-content">
+        <div class="demo" id="demo"></div>
+        <h1>جفت‌یاب</h1>
+        <p class="subtitle">کارت‌ها را بزن و جفت‌های یک‌شکل را پیدا کن.</p>
+        <p class="ask">چند سالته؟</p>
+        <div class="ages" id="ages"></div>
+        <button class="btn small white sound-btn" onclick="toggleSound()">
+          صدا: روشن
+        </button>
       </div>
     </div>
 
-    <div class="footer-bottom">
-      <div class="small">© 2025 Beauty Shop. All rights reserved.</div>
-      <div class="small">Terms • Privacy • Cookies</div>
+    <div class="screen" id="map">
+      <div class="topbar">
+        <button class="btn small white" onclick="showScreen('home')">
+          خانه
+        </button>
+        <h2>مرحله‌ها</h2>
+        <button class="btn small white sound-btn2" onclick="toggleSound()">
+          صدا: روشن
+        </button>
+      </div>
+      <div id="rows" style="width: 100%"></div>
     </div>
-  </footer>
-</body>
+
+    <div class="screen" id="game">
+      <div class="topbar">
+        <button class="btn small white" onclick="goToMap()">نقشه</button>
+        <h2 id="level-title">مرحله ۱</h2>
+        <button class="btn small mint" onclick="startLevel(currentLevel)">
+          از نو
+        </button>
+      </div>
+      <div class="chips">
+        <div class="chip" id="moves-chip">حرکت: ۰</div>
+        <div class="chip" id="time-chip">۰:۰۰</div>
+      </div>
+      <div class="board" id="board"></div>
+    </div>
+
+    <div class="overlay" id="overlay">
+      <div class="panel" id="panel"></div>
+    </div>
+
+    <script>
+      let symbols = [
+        { shape: "circle", color: "#FF5A4F" },
+        { shape: "star", color: "#FFC93C" },
+        { shape: "square", color: "#3A86FF" },
+        { shape: "triangle", color: "#5BD35B" },
+        { shape: "heart", color: "#FF7EB6" },
+        { shape: "diamond", color: "#7B5CFF" },
+        { shape: "plus", color: "#FF922B" },
+        { shape: "hexagon", color: "#2EC4B6" },
+        { shape: "drop", color: "#3A86FF" },
+        { shape: "bolt", color: "#FFC93C" },
+        { shape: "circle", color: "#3A86FF" },
+        { shape: "star", color: "#FF7EB6" },
+        { shape: "heart", color: "#FF5A4F" },
+        { shape: "triangle", color: "#FF922B" },
+      ];
+
+      let levels = [
+        { pairs: 2, cols: 2, moves: 0, time: 0 }, // 1
+        { pairs: 3, cols: 3, moves: 0, time: 0 }, // 2
+        { pairs: 4, cols: 4, moves: 0, time: 0 }, // 3
+        { pairs: 6, cols: 4, moves: 0, time: 0 }, // 4
+        { pairs: 6, cols: 4, moves: 14, time: 0 }, // 5
+        { pairs: 8, cols: 4, moves: 22, time: 0 }, // 6
+        { pairs: 8, cols: 4, moves: 0, time: 80 }, // 7
+        { pairs: 10, cols: 5, moves: 0, time: 100 }, // 8
+        { pairs: 10, cols: 5, moves: 0, time: 80 }, // 9
+        { pairs: 12, cols: 4, moves: 0, time: 120 }, // 10
+        { pairs: 12, cols: 4, moves: 0, time: 95 }, // 11
+        { pairs: 14, cols: 4, moves: 0, time: 120 }, // 12
+      ];
+
+      let groups = [
+        { name: "۳ تا ۵ سال", level: "آسان", start: 1, color: "#2EC4B6" },
+        { name: "۶ تا ۸ سال", level: "متوسط", start: 5, color: "#FFC93C" },
+        { name: "۹ تا ۱۲ سال", level: "سخت", start: 9, color: "#FF7A6B" },
+      ];
+
+      let unlocked = 1; // آخرین مرحله‌ای که باز شده
+      let starsSaved = {}; // ستاره‌ی هر مرحله
+      let currentLevel = 1;
+      let firstCard = null; // کارت اول که باز شده
+      let secondCard = null; // کارت دوم
+      let locked = false;
+      let moves = 0;
+      let matched = 0;
+      let seconds = 0;
+      let timerId = null;
+      let soundOn = true;
+      let audioCtx = null;
+
+      function toFa(n) {
+        let text = String(n);
+        let digits = "۰۱۲۳۴۵۶۷۸۹";
+        let result = "";
+        for (let i = 0; i < text.length; i++) {
+          let ch = text[i];
+          if (ch >= "0" && ch <= "9") {
+            result = result + digits[Number(ch)];
+          } else {
+            result = result + ch;
+          }
+        }
+        return result;
+      }
+
+      // لیست را قاطی می‌کند
+      function shuffle(list) {
+        for (let i = list.length - 1; i > 0; i--) {
+          let j = Math.floor(Math.random() * (i + 1));
+          let temp = list[i];
+          list[i] = list[j];
+          list[j] = temp;
+        }
+        return list;
+      }
+
+      // یک شکل SVG می‌کشد
+      function drawShape(shape, color) {
+        let inner = "";
+        if (shape === "circle") {
+          inner = '<circle cx="50" cy="50" r="36"/>';
+        } else if (shape === "square") {
+          inner = '<rect x="16" y="16" width="68" height="68" rx="10"/>';
+        } else if (shape === "triangle") {
+          inner = '<polygon points="50,12 90,84 10,84"/>';
+        } else if (shape === "star") {
+          inner =
+            '<polygon points="50,8 62,37 93,38 69,57 77,88 50,70 23,88 31,57 7,38 38,37"/>';
+        } else if (shape === "heart") {
+          inner =
+            '<path d="M50 86 C8 56 12 22 34 20 C44 19 50 30 50 30 C50 30 56 19 66 20 C88 22 92 56 50 86 Z"/>';
+        } else if (shape === "diamond") {
+          inner = '<polygon points="50,8 90,50 50,92 10,50"/>';
+        } else if (shape === "plus") {
+          inner =
+            '<polygon points="37,12 63,12 63,37 88,37 88,63 63,63 63,88 37,88 37,63 12,63 12,37 37,37"/>';
+        } else if (shape === "hexagon") {
+          inner = '<polygon points="50,9 86,29 86,71 50,91 14,71 14,29"/>';
+        } else if (shape === "drop") {
+          inner =
+            '<path d="M50 10 C50 10 20 46 20 64 A30 30 0 0 0 80 64 C80 46 50 10 50 10 Z"/>';
+        } else if (shape === "bolt") {
+          inner = '<polygon points="58,8 22,54 46,54 38,92 78,42 54,42"/>';
+        }
+        return (
+          '<svg viewBox="0 0 100 100" aria-hidden="true">' +
+          '<g fill="' +
+          color +
+          '" stroke="#1E1B4B" stroke-width="6" stroke-linejoin="round">' +
+          inner +
+          "</g></svg>"
+        );
+      }
+
+      // ذخیره و خواندن پیشرفت بازی
+      function saveProgress() {
+        try {
+          localStorage.setItem(
+            "jofteyab",
+            JSON.stringify({ unlocked: unlocked, stars: starsSaved }),
+          );
+        } catch (e) {}
+      }
+      function loadProgress() {
+        try {
+          let text = localStorage.getItem("jofteyab");
+          if (text) {
+            let data = JSON.parse(text);
+            unlocked = data.unlocked;
+            starsSaved = data.stars;
+          }
+        } catch (e) {}
+      }
+
+      // ---------- صدا ----------
+      function playSound(type) {
+        if (soundOn === false) {
+          return;
+        }
+        try {
+          if (audioCtx === null) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          }
+          let notes = [];
+          if (type === "flip") {
+            notes = [520];
+          }
+          if (type === "match") {
+            notes = [660, 880];
+          }
+          if (type === "wrong") {
+            notes = [260];
+          }
+          if (type === "win") {
+            notes = [523, 659, 784, 1047];
+          }
+          if (type === "lose") {
+            notes = [330, 262];
+          }
+
+          for (let i = 0; i < notes.length; i++) {
+            let osc = audioCtx.createOscillator();
+            let gain = audioCtx.createGain();
+            let start = audioCtx.currentTime + i * 0.13;
+            osc.type = "sine";
+            osc.frequency.value = notes[i];
+            gain.gain.setValueAtTime(0.18, start);
+            gain.gain.exponentialRampToValueAtTime(0.001, start + 0.18);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(start);
+            osc.stop(start + 0.2);
+          }
+        } catch (e) {}
+      }
+
+      // دکمه‌ی روشن و خاموش کردن صدا
+      function toggleSound() {
+        soundOn = !soundOn;
+        let text = "صدا: خاموش";
+        if (soundOn) {
+          text = "صدا: روشن";
+        }
+        let buttons = document.querySelectorAll(".sound-btn, .sound-btn2");
+        for (let i = 0; i < buttons.length; i++) {
+          buttons[i].textContent = text;
+        }
+      }
+
+      function showScreen(id) {
+        let ids = ["home", "map", "game"];
+        for (let i = 0; i < ids.length; i++) {
+          document.getElementById(ids[i]).classList.remove("active");
+        }
+        document.getElementById(id).classList.add("active");
+        window.scrollTo(0, 0);
+      }
+
+      function goToMap() {
+        stopTimer();
+        closeOverlay();
+        buildMap();
+        showScreen("map");
+      }
+
+      function buildHome() {
+        // کارت‌های نمونه بالای صفحه
+        let demo = document.getElementById("demo");
+        let demoSymbols = [1, 1, 0];
+        for (let i = 0; i < demoSymbols.length; i++) {
+          let s = symbols[demoSymbols[i]];
+          demo.innerHTML =
+            demo.innerHTML +
+            '<div class="card"><div class="inner">' +
+            '<div class="face back">؟</div>' +
+            '<div class="face front">' +
+            drawShape(s.shape, s.color) +
+            "</div>" +
+            "</div></div>";
+        }
+
+        let decor = document.getElementById("decor");
+        decor.innerHTML =
+          '<div style="position:absolute;top:30px;right:-10px;transform:rotate(14deg)">' +
+          drawShape("triangle", "#5BD35B") +
+          "</div>" +
+          '<div style="position:absolute;top:190px;left:-18px;transform:rotate(-12deg)">' +
+          drawShape("heart", "#FF7EB6") +
+          "</div>" +
+          '<div style="position:absolute;bottom:160px;right:-16px;transform:rotate(10deg)">' +
+          drawShape("hexagon", "#2EC4B6") +
+          "</div>" +
+          '<div style="position:absolute;bottom:40px;left:-10px;transform:rotate(-16deg)">' +
+          drawShape("bolt", "#FFC93C") +
+          "</div>";
+        let decorSvgs = decor.querySelectorAll("svg");
+        for (let i = 0; i < decorSvgs.length; i++) {
+          decorSvgs[i].style.position = "static";
+        }
+
+        // دکمه‌های سن
+        let box = document.getElementById("ages");
+        box.innerHTML = "";
+        for (let i = 0; i < groups.length; i++) {
+          let g = groups[i];
+          let b = document.createElement("button");
+          b.className = "age-btn";
+          b.style.background = g.color;
+
+          // هر چه سن بیشتر، شکل‌های بیشتر
+          let icons = "";
+          for (let k = 0; k <= i; k++) {
+            icons = icons + drawShape(symbols[i * 3 + k].shape, "#ffffff");
+          }
+          b.innerHTML =
+            '<span class="age-icons">' +
+            icons +
+            "</span>" +
+            '<span class="age-text"><b>' +
+            g.name +
+            "</b><small>" +
+            g.level +
+            "</small></span>";
+          b.onclick = function () {
+            chooseAge(i);
+          };
+          box.appendChild(b);
+        }
+      }
+
+      // وقتی بچه سنش را انتخاب کرد
+      function chooseAge(i) {
+        if (unlocked < groups[i].start) {
+          unlocked = groups[i].start;
+        }
+        saveProgress();
+        buildMap();
+        showScreen("map");
+      }
+
+      function buildMap() {
+        let rows = document.getElementById("rows");
+        rows.innerHTML = "";
+
+        for (let gi = 0; gi < groups.length; gi++) {
+          let g = groups[gi];
+          let row = document.createElement("div");
+          row.className = "row";
+          row.style.background = g.color;
+
+          let title = document.createElement("div");
+          title.className = "row-title";
+          title.innerHTML = g.level + "<small>" + g.name + "</small>";
+          row.appendChild(title);
+
+          let bubbles = document.createElement("div");
+          bubbles.className = "bubbles";
+
+          for (let n = g.start; n < g.start + 4; n++) {
+            let b = document.createElement("button");
+            b.className = "bubble";
+
+            if (n > unlocked) {
+              // مرحله قفل است
+              b.className = "bubble locked";
+              b.disabled = true;
+              b.setAttribute("aria-label", "مرحله " + toFa(n) + " قفل است");
+              b.innerHTML =
+                '<svg class="lock" viewBox="0 0 40 40" aria-hidden="true">' +
+                '<path d="M11 18 V13 A9 9 0 0 1 29 13 V18" fill="none" stroke="#1E1B4B" stroke-width="4"/>' +
+                '<rect x="7" y="18" width="26" height="18" rx="5" fill="#8E91B8" stroke="#1E1B4B" stroke-width="4"/>' +
+                "</svg>";
+            } else {
+              let got = starsSaved[n] || 0;
+              let starsHtml = "";
+              for (let k = 0; k < 3; k++) {
+                if (k < got) {
+                  starsHtml = starsHtml + drawShape("star", "#FFC93C");
+                } else {
+                  starsHtml = starsHtml + drawShape("star", "#E3E4F2");
+                }
+              }
+              b.setAttribute("aria-label", "مرحله " + toFa(n));
+              b.innerHTML =
+                "<span>" +
+                toFa(n) +
+                '</span><span class="stars">' +
+                starsHtml +
+                "</span>";
+              b.onclick = makeLevelStarter(n);
+            }
+            bubbles.appendChild(b);
+          }
+          row.appendChild(bubbles);
+          rows.appendChild(row);
+        }
+      }
+
+      function makeLevelStarter(n) {
+        return function () {
+          startLevel(n);
+        };
+      }
+
+      function startLevel(n) {
+        closeOverlay();
+        stopTimer();
+
+        currentLevel = n;
+        let lv = levels[n - 1];
+
+        moves = 0;
+        matched = 0;
+        firstCard = null;
+        secondCard = null;
+        locked = false;
+        seconds = lv.time;
+
+        document.getElementById("level-title").textContent = "مرحله " + toFa(n);
+
+        let ids = [];
+        for (let i = 0; i < symbols.length; i++) {
+          ids.push(i);
+        }
+        if (n > 4) {
+          ids = shuffle(ids);
+        }
+        ids = ids.slice(0, lv.pairs);
+
+        // هر شکل دو بار در لیست کارت‌ها می‌آید
+        let list = [];
+        for (let i = 0; i < ids.length; i++) {
+          list.push(ids[i]);
+          list.push(ids[i]);
+        }
+        list = shuffle(list);
+
+        // ساختن کارت‌ها
+        let board = document.getElementById("board");
+        board.innerHTML = "";
+        board.style.gridTemplateColumns = "repeat(" + lv.cols + ", 1fr)";
+        board.style.width = "min(100%, " + lv.cols * 130 + "px)";
+
+        for (let i = 0; i < list.length; i++) {
+          let s = symbols[list[i]];
+          let card = document.createElement("button");
+          card.className = "card";
+          card.setAttribute("aria-label", "کارت");
+          card.setAttribute("data-symbol", list[i]);
+          card.innerHTML =
+            '<div class="inner">' +
+            '<div class="face back">؟</div>' +
+            '<div class="face front">' +
+            drawShape(s.shape, s.color) +
+            "</div>" +
+            "</div>";
+          card.onclick = function () {
+            flipCard(card);
+          };
+          board.appendChild(card);
+        }
+
+        updateStats();
+        showScreen("game");
+
+        if (lv.time > 0) {
+          startTimer();
+        }
+      }
+
+      function startTimer() {
+        timerId = setInterval(function () {
+          seconds = seconds - 1;
+          updateStats();
+          if (seconds <= 0) {
+            stopTimer();
+            finishLose("time");
+          }
+        }, 1000);
+      }
+
+      function stopTimer() {
+        if (timerId !== null) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+      }
+
+      // عددهای بالای صفحه را به‌روز می‌کند
+      function updateStats() {
+        let lv = levels[currentLevel - 1];
+
+        let movesText = "حرکت: " + toFa(moves);
+        if (lv.moves > 0) {
+          movesText = movesText + " از " + toFa(lv.moves);
+        }
+        document.getElementById("moves-chip").textContent = movesText;
+
+        let timeChip = document.getElementById("time-chip");
+        if (lv.time > 0) {
+          timeChip.style.display = "block";
+          let m = Math.floor(seconds / 60);
+          let s = seconds % 60;
+          let sText = String(s);
+          if (s < 10) {
+            sText = "0" + sText;
+          }
+          timeChip.textContent = toFa(m) + ":" + toFa(sText);
+          if (seconds <= 10) {
+            timeChip.className = "chip hurry";
+          } else {
+            timeChip.className = "chip";
+          }
+        } else {
+          timeChip.style.display = "none";
+        }
+      }
+
+      function flipCard(card) {
+        if (locked) {
+          return;
+        }
+        if (card.classList.contains("open")) {
+          return;
+        }
+        if (card.classList.contains("done")) {
+          return;
+        }
+
+        card.classList.add("open");
+        playSound("flip");
+
+        // کارت اول
+        if (firstCard === null) {
+          firstCard = card;
+          return;
+        }
+
+        // کارت دوم
+        secondCard = card;
+        locked = true;
+        moves = moves + 1;
+        updateStats();
+
+        let lv = levels[currentLevel - 1];
+
+        if (
+          firstCard.getAttribute("data-symbol") ===
+          secondCard.getAttribute("data-symbol")
+        ) {
+          // جفت پیدا شد
+          let a = firstCard;
+          let b = secondCard;
+          setTimeout(function () {
+            a.classList.add("done");
+            b.classList.add("done");
+            playSound("match");
+            matched = matched + 1;
+            firstCard = null;
+            secondCard = null;
+            locked = false;
+            if (matched === lv.pairs) {
+              setTimeout(finishWin, 600);
+            }
+          }, 500);
+        } else {
+          let wait = 900;
+          if (currentLevel <= 4) {
+            wait = 1300;
+          }
+
+          let a = firstCard;
+          let b = secondCard;
+          setTimeout(function () {
+            playSound("wrong");
+            a.classList.remove("open");
+            b.classList.remove("open");
+            firstCard = null;
+            secondCard = null;
+            locked = false;
+            // اگر حرکت‌ها تمام شد
+            if (lv.moves > 0 && moves >= lv.moves) {
+              finishLose("moves");
+            }
+          }, wait);
+        }
+      }
+
+      function finishWin() {
+        stopTimer();
+        let lv = levels[currentLevel - 1];
+
+        // محاسبه‌ی ستاره‌ها
+        let good = lv.pairs * 1.6;
+        if (currentLevel <= 4) {
+          good = lv.pairs * 2.2;
+        }
+        let stars = 1;
+        if (moves <= good * 1.6) {
+          stars = 2;
+        }
+        if (moves <= good) {
+          stars = 3;
+        }
+
+        // ذخیره‌ی بهترین ستاره
+        let old = starsSaved[currentLevel] || 0;
+        if (stars > old) {
+          starsSaved[currentLevel] = stars;
+        }
+
+        // باز کردن مرحله‌ی بعد
+        if (currentLevel < levels.length && currentLevel + 1 > unlocked) {
+          unlocked = currentLevel + 1;
+        }
+        saveProgress();
+
+        playSound("win");
+        confetti();
+
+        let starsHtml = "";
+        for (let k = 0; k < 3; k++) {
+          if (k < stars) {
+            starsHtml = starsHtml + drawShape("star", "#FFC93C");
+          } else {
+            starsHtml = starsHtml + drawShape("star", "#E3E4F2");
+          }
+        }
+
+        let message = "همه‌ی جفت‌ها را با " + toFa(moves) + " حرکت پیدا کردی.";
+        let buttons = "";
+        if (currentLevel < levels.length) {
+          buttons =
+            '<button class="btn" onclick="startLevel(' +
+            (currentLevel + 1) +
+            ')">مرحله بعد</button>';
+        } else {
+          message = "همه‌ی مرحله‌ها را تمام کردی. تو قهرمان جفت‌یابی!";
+        }
+        buttons =
+          buttons +
+          '<button class="btn small white" onclick="goToMap()">نقشه</button>';
+
+        showOverlay("آفرین!", message, starsHtml, buttons);
+      }
+
+      function finishLose(reason) {
+        stopTimer();
+        locked = true;
+        playSound("lose");
+
+        let title = "وقت تمام شد";
+        if (reason === "moves") {
+          title = "حرکت‌ها تمام شد";
+        }
+
+        let buttons =
+          '<button class="btn" onclick="startLevel(currentLevel)">دوباره</button>' +
+          '<button class="btn small white" onclick="goToMap()">نقشه</button>';
+
+        showOverlay(
+          title,
+          "یک بار دیگر امتحان کن. این بار حتماً می‌شود!",
+          "",
+          buttons,
+        );
+      }
+
+      function showOverlay(title, message, starsHtml, buttonsHtml) {
+        let html = "<h3>" + title + "</h3>";
+        if (starsHtml !== "") {
+          html = html + '<div class="big-stars">' + starsHtml + "</div>";
+        }
+        html =
+          html +
+          "<p>" +
+          message +
+          '</p><div class="buttons">' +
+          buttonsHtml +
+          "</div>";
+        document.getElementById("panel").innerHTML = html;
+        document.getElementById("overlay").classList.add("show");
+      }
+
+      function closeOverlay() {
+        document.getElementById("overlay").classList.remove("show");
+      }
+
+      function confetti() {
+        let colors = [
+          "#FF5A4F",
+          "#FFC93C",
+          "#2EC4B6",
+          "#7B5CFF",
+          "#3A86FF",
+          "#FF7EB6",
+        ];
+        for (let i = 0; i < 30; i++) {
+          let piece = document.createElement("div");
+          piece.className = "confetti";
+          piece.style.left = Math.random() * 100 + "%";
+          piece.style.background =
+            colors[Math.floor(Math.random() * colors.length)];
+          piece.style.animationDelay = Math.random() * 0.8 + "s";
+          document.body.appendChild(piece);
+          // بعد از چند ثانیه پاک می‌شود
+          setTimeout(function () {
+            piece.remove();
+          }, 3600);
+        }
+      }
+
+      loadProgress();
+      buildHome();
+    </script>
+  </body>
 </html>
