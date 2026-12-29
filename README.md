@@ -6,13 +6,13 @@ The project is just two files, one for the page and its logic, one for the look.
 
 ## Running it
 
-Open `jofteyab.html` in a browser. `style.css` needs to sit next to it, since that is the path the HTML links to. No server is needed. Vazirmatn is loaded from Google Fonts in the HTML; without internet the game still works and the font falls back to Tahoma or Segoe UI. If you want it fully offline, download Vazirmatn, put it next to the files, and define it with `@font-face` instead of the Google Fonts link.
+Open `index.html` in a browser. `style.css` needs to sit next to it, since that is the path the HTML links to. No server is needed. Vazirmatn is loaded from Google Fonts in the HTML; without internet the game still works and the font falls back to Tahoma or Segoe UI. If you want it fully offline, download Vazirmatn, put it next to the files, and define it with `@font-face` instead of the Google Fonts link.
 
 There are no automated tests; opening the page in a browser is how you try it. Progress is stored with `localStorage`, so in private mode or when the browser blocks storage, the game works but does not save.
 
 ## The files
 
-**`jofteyab.html`** has three screens, `home`, `map`, and `game`, plus a full-screen overlay (`#overlay`) for end-of-level messages. The page starts with `lang="fa"` and `dir="rtl"`. Screens are switched by the `active` class and the `showScreen` function. All the game logic lives in the `<script>` at the bottom of the file: the shape and level definitions, SVG drawing, sound, and star scoring. Card shapes are inline SVG, and the game has no image files.
+**`index.html`** has three screens, `home`, `map`, and `game`, plus a full-screen overlay (`#overlay`) for end-of-level messages. The page starts with `lang="fa"` and `dir="rtl"`. Screens are switched by the `active` class and the `showScreen` function. All the game logic lives in the `<script>` at the bottom of the file: the shape and level definitions, SVG drawing, sound, and star scoring. Card shapes are inline SVG, and the game has no image files.
 
 **`style.css`** handles the look. The main colours are defined in `:root`. Buttons sit on an offset shadow and press down on `:active`. Cards flip with `perspective` and `rotateY`. At 480 pixels and below a few values shrink. There are `:focus-visible` outlines for buttons and cards, and `prefers-reduced-motion` turns off all animations and transitions.
 
